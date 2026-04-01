@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Boost Coding Productivity with OpenClaw + Telegram</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/white.css">
+  <style>
+    .reveal h1 { font-size: 2.2em; }
+    .reveal h2 { font-size: 1.6em; color: #333; }
+    .reveal section { text-align: left; }
+    .reveal .center { text-align: center; }
+    .reveal ul { font-size: 0.85em; }
+    .reveal li { margin-bottom: 0.5em; }
+    .reveal .subtitle { color: #888; font-size: 0.8em; }
+    .reveal .highlight { color: #42affa; font-weight: bold; }
+    .reveal .emoji-big { font-size: 1.5em; }
+    .reveal .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2em; font-size: 0.85em; }
+    .reveal blockquote { border-left: 4px solid #42affa; padding-left: 1em; font-style: italic; }
+    .reveal .tag { display: inline-block; background: #42affa; color: white; padding: 2px 10px; border-radius: 12px; font-size: 0.75em; margin: 2px; }
+    .reveal code { background: #f0f0f0; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; }
+    .reveal pre { width: 100%; }
+    .reveal pre code { background: #1e1e1e; color: #d4d4d4; padding: 12px; border-radius: 8px; font-size: 0.7em; display: block; white-space: pre-wrap; }
+    .reveal .step-num { display: inline-block; background: #42affa; color: white; width: 28px; height: 28px; line-height: 28px; border-radius: 50%; text-align: center; font-weight: bold; font-size: 0.8em; margin-right: 8px; }
+    .reveal .vs { text-align: center; font-size: 1.2em; color: #ccc; margin: 0.5em 0; }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- SLIDE 1: Title -->
+      <section class="center">
+        <h1>🦞 Boost Your Coding Productivity</h1>
+        <p style="font-size: 1.3em; color: #42affa;">OpenClaw + Telegram</p>
+        <p class="subtitle">Your AI Assistant, Right in Your Pocket</p>
+        <p class="subtitle">March 2026</p>
+      </section>
+
+      <!-- SLIDE 2: The Problem -->
+      <section>
+        <h2>🤔 The Everyday Struggle</h2>
+        <div class="two-col">
+          <div>
+            <h3>Without AI Assistant</h3>
+            <ul>
+              <li>Switch between IDE, docs, Stack Overflow</li>
+              <li>Manually search for syntax & APIs</li>
+              <li>Debug alone for hours</li>
+              <li>Copy-paste boilerplate repeatedly</li>
+              <li>Context lost between sessions</li>
+            </ul>
+          </div>
+          <div>
+            <h3>With OpenClaw + Telegram</h3>
+            <ul>
+              <li>Ask directly from your phone 📱</li>
+              <li>Get answers in seconds</li>
+              <li>AI pairs with you to debug</li>
+              <li>Generates scaffolding instantly</li>
+              <li>Persistent memory across sessions 🧠</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: What is OpenClaw -->
+      <section>
+        <h2>🦞 What is OpenClaw?</h2>
+        <p>A self-hosted AI gateway that connects <span class="highlight">any LLM</span> to <span class="highlight">any messaging platform</span>.</p>
+        <br>
+        <ul>
+          <li><strong>Open source</strong> — runs on your own machine</li>
+          <li><strong>Multi-channel</strong> — Telegram, Discord, WhatsApp, Signal</li>
+          <li><strong>Model-agnostic</strong> — OpenAI, Claude, Gemini, local models, custom endpoints</li>
+          <li><strong>Tool-capable</strong> — read/write files, run commands, search web, manage cron</li>
+          <li><strong>Persistent workspace</strong> — memory files, project context, skills</li>
+        </ul>
+        <br>
+        <p><span class="tag">Self-Hosted</span> <span class="tag">Privacy-First</span> <span class="tag">Extensible</span></p>
+      </section>
+
+      <!-- SLIDE 4: Why Telegram -->
+      <section>
+        <h2>📱 Why Telegram?</h2>
+        <div class="two-col">
+          <div>
+            <h3>Developer-Friendly</h3>
+            <ul>
+              <li>Instant setup via BotFather</li>
+              <li>Markdown & code formatting</li>
+              <li>Lightning-fast messaging</li>
+              <li>Works on phone, desktop, web</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Always With You</h3>
+            <ul>
+              <li>Ask questions on the go 🚶</li>
+              <li>Quick code review during commute</li>
+              <li>Get alerts & reminders</li>
+              <li>Voice messages → AI responses</li>
+            </ul>
+          </div>
+        </div>
+        <br>
+        <blockquote>"Your coding assistant is now as close as your chat app."</blockquote>
+      </section>
+
+      <!-- SLIDE 5: Setup -->
+      <section>
+        <h2>⚡ Quick Setup (5 Minutes)</h2>
+        <ol style="font-size: 0.85em;">
+          <li><span class="step-num">1</span> Install OpenClaw: <code>npm i -g openclaw</code></li>
+          <li><span class="step-num">2</span> Create Telegram bot via <a href="https://t.me/BotFather">@BotFather</a></li>
+          <li><span class="step-num">3</span> Run <code>openclaw configure</code> — follow guided setup</li>
+          <li><span class="step-num">4</span> Set your LLM provider & API key</li>
+          <li><span class="step-num">5</span> Start gateway: <code>openclaw gateway start</code></li>
+          <li><span class="step-num">6</span> Say hello to your bot 🎉</li>
+        </ol>
+        <br>
+        <p style="font-size: 0.8em; color: #888;">Works on Linux, macOS, Raspberry Pi — even in a Docker container.</p>
+      </section>
+
+      <!-- SLIDE 6: Coding Use Cases -->
+      <section>
+        <h2>💻 Coding Use Cases</h2>
+        <div class="two-col">
+          <div>
+            <h3>🛠️ Build Faster</h3>
+            <ul>
+              <li>"Create a FastAPI CRUD for stocks"</li>
+              <li>"Generate a Filament resource"</li>
+              <li>"Scaffold a React component"</li>
+              <li>"Write unit tests for this model"</li>
+            </ul>
+          </div>
+          <div>
+            <h3>🐛 Debug Smarter</h3>
+            <ul>
+              <li>"Why is this route returning 500?"</li>
+              <li>"Fix this SQLAlchemy error"</li>
+              <li>"Check my logs for errors"</li>
+              <li>"Run the test suite & report"</li>
+            </ul>
+          </div>
+        </div>
+        <br>
+        <div class="two-col">
+          <div>
+            <h3>📦 Manage Projects</h3>
+            <ul>
+              <li>"Git commit & push to GitHub"</li>
+              <li>"Run database migrations"</li>
+              <li>"Install dependencies & start server"</li>
+            </ul>
+          </div>
+          <div>
+            <h3>🧠 Learn & Research</h3>
+            <ul>
+              <li>"Explain this design pattern"</li>
+              <li>"Compare FastAPI vs Express"</li>
+              <li>"Search the web for this API"</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7: Real Example -->
+      <section>
+        <h2>💬 Real Example: A Day in the Life</h2>
+        <pre><code>👤  Fix the Filament v4 breaking error in my project
+
+🦞  Found it. Filament v4.9 replaced Form/Infolist
+    with Schema. Rewriting MedicalSupplyResource...
+
+👤  Can you also push antrian-monitoring to GitHub?
+
+🦞  Done! Repo created at github.com/teguhe/antrian-monitoring
+    Pushed 56 files on master branch.
+
+👤  Remind me in 2 hours to test the API endpoints
+
+🦞  ⏰ Reminder set! I'll ping you at 23:55.
+
+👤  Buat slide tentang openclaw dong
+
+🦞  🎨 Opening slides in your browser now...</code></pre>
+      </section>
+
+      <!-- SLIDE 8: Key Features -->
+      <section>
+        <h2>🔑 Features That Boost Productivity</h2>
+        <ul>
+          <li><span class="highlight">Memory System</span> — Remembers your projects, decisions, and context across sessions</li>
+          <li><span class="highlight">Cron Jobs</span> — Schedule reminders, periodic checks, automated tasks</li>
+          <li><span class="highlight">Heartbeat</span> — Proactive monitoring: emails, calendar, server health</li>
+          <li><span class="highlight">Skills</span> — Extensible skill system (weather, security, slideshow, custom...)</li>
+          <li><span class="highlight">Sub-agents</span> — Spawn parallel agents for complex multi-step tasks</li>
+          <li><span class="highlight">File Operations</span> — Read, write, edit files directly on your machine</li>
+          <li><span class="highlight">Shell Access</span> — Run any command with safety guardrails</li>
+          <li><span class="highlight">Web Search</span> — Instantly look up docs, APIs, solutions</li>
+        </ul>
+      </section>
+
+      <!-- SLIDE 9: Tips -->
+      <section>
+        <h2>💡 Pro Tips</h2>
+        <ol>
+          <li><strong>Be specific</strong> — "Fix the 500 error on /admin/medical-supplies" beats "fix my app"</li>
+          <li><strong>Use context</strong> — OpenClaw remembers your workspace & projects</li>
+          <li><strong>Iterate</strong> — "Make it cleaner", "Add error handling", "Refactor this"</li>
+          <li><strong>Go mobile</strong> — Quick questions & reviews from Telegram on your phone</li>
+          <li><strong>Use reminders</strong> — "Remind me in 30 min to check the deploy"</li>
+          <li><strong>Leverage skills</strong> — Create custom skills for repetitive workflows</li>
+          <li><strong>Let it be proactive</strong> — Heartbeat checks can catch issues before you notice</li>
+        </ol>
+      </section>
+
+      <!-- SLIDE 10: Architecture -->
+      <section>
+        <h2>🏗️ Simple Architecture</h2>
+        <pre><code>┌─────────────┐     ┌─────────────────┐     ┌──────────┐
+│  Telegram   │────▶│   OpenClaw      │────▶│   LLM    │
+│  (your phone│     │   Gateway       │     │ Provider │
+│   / desktop)│     │   (your PC)     │     │          │
+└─────────────┘     └────────┬────────┘     └──────────┘
+                             │
+                    ┌────────┴────────┐
+                    │                 │
+               ┌────▼────┐    ┌──────▼──────┐
+               │ Workspace│    │  Your Code  │
+               │ Memory   │    │  Projects   │
+               │ Skills   │    │  Databases  │
+               └─────────┘    └─────────────┘</code></pre>
+      </section>
+
+      <!-- SLIDE 11: Thank You -->
+      <section class="center">
+        <h1>🚀 Start Coding Smarter</h1>
+        <p style="font-size: 1.2em;">Install → Configure → Chat → Ship</p>
+        <br>
+        <p><a href="https://docs.openclaw.ai">docs.openclaw.ai</a></p>
+        <p><a href="https://github.com/openclaw/openclaw">github.com/openclaw/openclaw</a></p>
+        <p><a href="https://discord.com/invite/clawd">discord.com/invite/clawd</a></p>
+        <br>
+        <p style="font-size: 1.5em;">🦞</p>
+        <p class="subtitle">Thank You — Questions?</p>
+      </section>
+
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      slideNumber: true,
+      transition: 'slide',
+      width: 960,
+      height: 700,
+    });
+  </script>
+</body>
+</html>
